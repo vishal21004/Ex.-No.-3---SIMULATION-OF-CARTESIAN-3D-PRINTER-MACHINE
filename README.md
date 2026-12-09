@@ -1,5 +1,5 @@
-# Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 07/12/2026
+# Ex No 4  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
+
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -74,11 +74,6 @@
 
 <img width="1475" height="826" alt="image" src="https://github.com/user-attachments/assets/0a9814b8-a888-4596-b41f-7cfe6bceff87" />
 
-
-
-
-### Name: Kabira A
-### Register Number: 212224040146
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
